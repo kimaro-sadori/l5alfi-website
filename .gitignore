@@ -6,3 +6,9 @@ db.sqlite3
 *.log
 /staticfiles/
 .DS_Store
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
